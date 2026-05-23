@@ -1,0 +1,29 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# User Uploads (Gambar/File Konten CMS)
+# Mengabaikan semua gambar yang diupload via CMS agar tidak memenuhi repo Git, 
+# tetapi mempertahankan foldernya agar struktur folder tetap utuh.
+public/img/uploads/*
+!public/img/uploads/.gitkeep
+
+# Error Logs
+error_log
+php_errors.log
+*.log
+
+# Composer (Jika digunakan ke depannya)
+vendor/
+composer.phar

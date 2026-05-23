@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /auth/
+Disallow: /dashboard/
+Disallow: /articles/
+Disallow: /categories/
+Disallow: /settings/
+Disallow: /users/
+
+Sitemap: http://localhost/prospektiv/public/sitemap
