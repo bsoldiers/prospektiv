@@ -19,6 +19,13 @@ Thumbs.db
 public/img/uploads/*
 !public/img/uploads/.gitkeep
 
+# Handover / documentation files (local only)
+handover_prompt.txt
+continue_prompt.md
+last_progress.md
+documentation_prospektiv_mvp.md
+*.zip
+
 # Error Logs
 error_log
 php_errors.log
